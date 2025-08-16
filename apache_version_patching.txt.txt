@@ -1,0 +1,7 @@
+Current Apache version: Apache/2.4.7 (Ubuntu)
+Configuration file modified: /etc/apache2/conf-enabled/security.conf
+Changes made:
+- Set ServerTokens to Prod
+- Set ServerSignature to Off
+Command used to reload Apache:
+sudo service apache2 reload

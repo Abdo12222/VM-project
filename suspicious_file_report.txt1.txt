@@ -1,0 +1,10 @@
+undetected files from clamAV:
+
+1:/home/ubuntu/Downloads/SSH-One
+
+Callout Domains: http://darkl0rd.com:7758/SSH-T, http://darkl0rd.com:7758/SSH-One
+
+
+2:/home/ubuntu/Downloads/tmplog
+
+Miner Connection: stratum+tcp://mine.ppxxmr.com:7777

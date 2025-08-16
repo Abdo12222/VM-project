@@ -1,0 +1,9 @@
+
+Threat Founds in /home/ubuntu/Downloads :
+
+/home/ubuntu/Downloads/ft32: Unix.Malware.Agent-6774375-0 
+
+/home/ubuntu/Downloads/ft64: Unix.Malware.Agent-6774336-0 
+
+/home/ubuntu/Downloads/wipefs: Unix.Tool.Miner-6443173-0
+

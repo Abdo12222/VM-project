@@ -1,0 +1,26 @@
+Backdoor username: darklord
+Backdoor process name: remotesec
+Backdoor port: 56565
+
+Justification:
+1. Rouge User Account ("darklord")
+Created during the attack on Jun 10 10:31:05 (system logs).
+Had UID=0, granting full root privileges.
+Not present in default system user lists.
+Multiple failed "su" attempts logged in /var/log/auth.log.
+
+2. Malicious Process ("remotesec")
+Found running from /tmp/, a suspicious location for persistent processes and running as root.
+Installed during the attack (Jun 10 11:12:11, per OSSEC Rule ID 2902).
+Outdated version (8.4) with known vulnerabilities.
+
+3. Unauthorized Port (56565)
+not a standard and a high port (56565) with no legitimate service.
+Opened at 10:36:45, coinciding with the attack timeline.
+Listening on all interfaces (0.0.0.0), exposing remote access.
+
+4. Supporting Evidence
+OSSEC logs confirm backdoor installation (Rule ID 2902).
+"netstat -ltnp" shows remotesec bound to port 56565.
+User "darklord" and process "remotesec" appear in logs.
+

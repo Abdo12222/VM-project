@@ -1,0 +1,34 @@
+1. SSH Hardening:
+
+Use SSH key authentication only.
+
+Change default SSH port from 22
+
+Install Fail2ban to block bruteforce attack.
+
+Set idle timeout: ClientAliveInterval 300
+
+
+
+
+2. Password Policies:
+
+Require more than 16 characters passwords
+
+Include password complexity
+
+Set password expiration (90 days)
+
+Limit password reuse (last 3)
+
+
+
+
+3. Additional:
+
+system updates
+
+Two-factor authentication (MFA)
+
+Firewall rules (allow only trusted IPs)
+Regular security audits

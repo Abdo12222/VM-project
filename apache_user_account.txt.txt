@@ -1,0 +1,18 @@
+Configuration file modified: /etc/apache2/apache2.conf
+Original Apache user: www-data
+New Apache user: apache-user
+New Apache group: apache-group
+Steps:
+1. Created a new user and group:
+   sudo groupadd apache-group
+   sudo useradd -r -s /usr/sbin/nologin -g apache-group apache-user
+
+2. Changed ownership of web root:
+   sudo chown -R apache-user:apache-group /var/www/html
+
+3. Updated apache2.conf:
+   User apache-user
+   Group apache-group
+
+4. Restarted Apache using:
+   sudo service apache2 restart
